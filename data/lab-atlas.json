@@ -96,14 +96,14 @@
     {
       "id": "person-zihang-su",
       "type": "person",
-      "title": "Zihang Su",
-      "summary": "Depression, suicide, affective computing, artificial intelligence.",
+      "title": "Zihang Su (苏子航)",
+      "summary": "Depression, suicide, digital biomarkers, and affective computing.",
       "url": "people.html#profile-05",
       "sourceIds": [
         "people"
       ],
-      "role": "Post-Doctoral Fellow",
-      "expertise": "Depression, suicide, affective computing, artificial intelligence."
+      "role": "Postdoctoral Researcher",
+      "expertise": "Depression, suicide, digital biomarkers, and affective computing."
     },
     {
       "id": "person-xiaoyu-lv",
@@ -168,14 +168,14 @@
     {
       "id": "person-yinan-duan",
       "type": "person",
-      "title": "Yinan Duan",
-      "summary": "Adolescent mental health, addictive behavior, lifestyle, and suicide behavior.",
+      "title": "Yinan Duan (段艺楠)",
+      "summary": "Adolescent mental health, self-harm and suicide prevention, with a focus on digital media use, cognitive development, and genetic vulnerability. Yinan combines longitudinal data with other multimodal measures to better assess mental health risks.",
       "url": "people.html#profile-11",
       "sourceIds": [
         "people"
       ],
-      "role": "Ph.D. student",
-      "expertise": "Adolescent mental health, addictive behavior, lifestyle, and suicide behavior."
+      "role": "PhD student, Vanke School of Public Health, Tsinghua University",
+      "expertise": "Adolescent mental health, self-harm and suicide prevention, with a focus on digital media use, cognitive development, and genetic vulnerability. Yinan combines longitudinal data with other multimodal measures to better assess mental health risks."
     },
     {
       "id": "person-xue-wen",
@@ -204,14 +204,14 @@
     {
       "id": "person-bowen-liu",
       "type": "person",
-      "title": "Bowen Liu",
-      "summary": "Child and Adolescent Mental Health, Symptom Network Analysis, Prevention and Intervention Strategies.",
+      "title": "Bowen Liu (刘博文)",
+      "summary": "Neural mechanisms linking interoception to self-harm and suicidal behavior, including how the brain senses, interprets, and regulates bodily signals. Bowen also develops and evaluates preventive interventions in schools and clinical settings.",
       "url": "people.html#profile-14",
       "sourceIds": [
         "people"
       ],
-      "role": "PH.D. student",
-      "expertise": "Child and Adolescent Mental Health, Symptom Network Analysis, Prevention and Intervention Strategies."
+      "role": "PhD student, Vanke School of Public Health, Tsinghua University",
+      "expertise": "Neural mechanisms linking interoception to self-harm and suicidal behavior, including how the brain senses, interprets, and regulates bodily signals. Bowen also develops and evaluates preventive interventions in schools and clinical settings."
     },
     {
       "id": "person-yunzhi-ding",
@@ -252,14 +252,14 @@
     {
       "id": "person-yuhan-zhang",
       "type": "person",
-      "title": "Yuhan Zhang",
-      "summary": "BetrayaAdolescent mental health, digital mental health intervention，non-suicidal self-injury (NSSI) and suicide.",
+      "title": "Zhang Yuhan (张宇晗)",
+      "summary": "Self-harm and suicide among adolescents.",
       "url": "people.html#profile-18",
       "sourceIds": [
         "people"
       ],
-      "role": "MPH student",
-      "expertise": "BetrayaAdolescent mental health, digital mental health intervention，non-suicidal self-injury (NSSI) and suicide."
+      "role": "Master’s student",
+      "expertise": "Self-harm and suicide among adolescents."
     },
     {
       "id": "person-xuan-geng",
@@ -324,16 +324,14 @@
     {
       "id": "person-shuohan-yang",
       "type": "person",
-      "title": "Shuohan Yang",
-      "summary": "Zhili College, Tsinghua University",
+      "title": "Yang Shuohan",
+      "summary": "Using multimodal data to identify suicide risk.",
       "url": "people.html#undergraduate-1",
       "sourceIds": [
         "people"
       ],
-      "role": "Zhili College, Tsinghua University",
-      "todo": [
-        "Add a verified one-line expertise summary."
-      ]
+      "role": "Master’s student",
+      "expertise": "Using multimodal data to identify suicide risk."
     },
     {
       "id": "person-dennis-chong",
@@ -366,30 +364,26 @@
     {
       "id": "person-jintao-guo",
       "type": "person",
-      "title": "Jintao Guo",
-      "summary": "School of health humanities, Peking University",
+      "title": "郭锦涛 (Jintao Guo)",
+      "summary": "Brain mechanisms of adolescent self-harm and suicidal behavior, their relationship to interoception, and how these findings can inform interventions and public mental health practice.",
       "url": "people.html#undergraduate-4",
       "sourceIds": [
         "people"
       ],
-      "role": "School of health humanities, Peking University",
-      "todo": [
-        "Add a verified one-line expertise summary."
-      ]
+      "role": "Master’s student, Vanke School of Public Health, Tsinghua University",
+      "expertise": "Brain mechanisms of adolescent self-harm and suicidal behavior, their relationship to interoception, and how these findings can inform interventions and public mental health practice."
     },
     {
       "id": "person-sihan-liu",
       "type": "person",
-      "title": "Sihan Liu",
-      "summary": "Department of Psychological and Cognitive Sciences, Tsinghua University",
+      "title": "Liu Sihan",
+      "summary": "Brain imaging research on suicidal and self-injurious behavior.",
       "url": "people.html#undergraduate-5",
       "sourceIds": [
         "people"
       ],
-      "role": "Department of Psychological and Cognitive Sciences, Tsinghua University",
-      "todo": [
-        "Add a verified one-line expertise summary."
-      ]
+      "role": "Master’s student",
+      "expertise": "Brain imaging research on suicidal and self-injurious behavior."
     },
     {
       "id": "person-weijian-wu",
@@ -430,26 +424,26 @@
     {
       "id": "person-shan-zhang",
       "type": "person",
-      "title": "Shan Zhang",
-      "summary": "Prevention, early identification and intervention of mental health problems.",
+      "title": "Shan Zhang (张珊)",
+      "summary": "Interoceptive mechanisms in suicide and self-harm. Shan combines MRI, physiological recordings, biomarkers, and ecological momentary assessment to identify potential intervention strategies.",
       "url": "people.html#profile-27",
       "sourceIds": [
         "people"
       ],
       "role": "Research Assistant",
-      "expertise": "Prevention, early identification and intervention of mental health problems."
+      "expertise": "Interoceptive mechanisms in suicide and self-harm. Shan combines MRI, physiological recordings, biomarkers, and ecological momentary assessment to identify potential intervention strategies."
     },
     {
       "id": "person-yanpeng-jin",
       "type": "person",
       "title": "Yanpeng Jin",
-      "summary": "Psychotherapeutic strategies for anxiety disorders and affective disorders，Emotional and behavioral adaptation issues in children and adolescents under distress.",
+      "summary": "Emotional and behavioral adaptation in children and adolescents experiencing distress.",
       "url": "people.html#profile-28",
       "sourceIds": [
         "people"
       ],
       "role": "Research Assistant",
-      "expertise": "Psychotherapeutic strategies for anxiety disorders and affective disorders，Emotional and behavioral adaptation issues in children and adolescents under distress."
+      "expertise": "Emotional and behavioral adaptation in children and adolescents experiencing distress."
     },
     {
       "id": "person-jingyan-yan",
@@ -1427,6 +1421,126 @@
       "sourceIds": [
         "profile-xinru-wang"
       ]
+    },
+    {
+      "id": "person-yufei-cai",
+      "type": "person",
+      "title": "Yufei Cai (蔡宇菲)",
+      "summary": "Transdiagnostic patterns of cognitive, learning, and behavioral difficulties in children with ADHD, autism, and specific learning difficulties. Yufei also studies developmental trajectories and differences in mental health symptoms and executive functioning in children and adolescents.",
+      "url": "people.html#profile-yufei-cai",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Postdoctoral researcher jointly recruited by Professor Chen and Dr. Cui at the Chinese Institute for Brain Research (CIBR), Beijing",
+      "expertise": "Transdiagnostic patterns of cognitive, learning, and behavioral difficulties in children with ADHD, autism, and specific learning difficulties. Yufei also studies developmental trajectories and differences in mental health symptoms and executive functioning in children and adolescents."
+    },
+    {
+      "id": "person-wong-on-lon",
+      "type": "person",
+      "title": "Wong On Lon (黄安麟)",
+      "summary": "Prevention and intervention for adolescent suicide and non-suicidal self-injury.",
+      "url": "people.html#profile-wong-on-lon",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Postdoctoral Fellow",
+      "expertise": "Prevention and intervention for adolescent suicide and non-suicidal self-injury."
+    },
+    {
+      "id": "person-shiyun-ji",
+      "type": "person",
+      "title": "Shiyun Ji (嵇诗芸)",
+      "summary": "Child and adolescent mental health, psychological resilience, family support, and school-based prevention of self-harm and suicide.",
+      "url": "people.html#profile-shiyun-ji",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Postdoctoral Researcher, Vanke School of Public Health, Tsinghua University",
+      "expertise": "Child and adolescent mental health, psychological resilience, family support, and school-based prevention of self-harm and suicide."
+    },
+    {
+      "id": "person-sheena-tiong",
+      "type": "person",
+      "title": "Sheena Tiong",
+      "summary": "Sheena studies how fundamental neuroscience can inform research on human behavior, education, and public health, particularly youth mental health and well-being.",
+      "url": "people.html#profile-sheena-tiong",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Visiting Researcher",
+      "expertise": "Sheena studies how fundamental neuroscience can inform research on human behavior, education, and public health, particularly youth mental health and well-being."
+    },
+    {
+      "id": "person-dong-hui",
+      "type": "person",
+      "title": "Dong Hui (董慧)",
+      "summary": "Interoception, adolescent mental health, and early detection and prevention of suicidal behavior.",
+      "url": "people.html#profile-dong-hui",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "MPH student",
+      "expertise": "Interoception, adolescent mental health, and early detection and prevention of suicidal behavior."
+    },
+    {
+      "id": "person-junhan-wo",
+      "type": "person",
+      "title": "Junhan Wo (沃俊含)",
+      "summary": "AI ethics, risk governance, and interventions related to suicide and self-harm in human–AI interaction, as well as digital mental health.",
+      "url": "people.html#profile-junhan-wo",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Master’s student in Applied Psychology, Tsinghua University",
+      "expertise": "AI ethics, risk governance, and interventions related to suicide and self-harm in human–AI interaction, as well as digital mental health."
+    },
+    {
+      "id": "person-shuochi-xu",
+      "type": "person",
+      "title": "Shuochi Xu (徐硕驰)",
+      "summary": "Executive function and interoception in psychopathology and self-injurious thoughts and behaviors, with a focus on how they interact in adolescent mental health.",
+      "url": "people.html#profile-shuochi-xu",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Master’s candidate",
+      "expertise": "Executive function and interoception in psychopathology and self-injurious thoughts and behaviors, with a focus on how they interact in adolescent mental health."
+    },
+    {
+      "id": "person-wenye-zou",
+      "type": "person",
+      "title": "Wenye Zou (邹文烨)",
+      "summary": "Child and adolescent mental health, suicide and self-harm prevention, psychological autopsy, qualitative research, and public mental health. Zoe is particularly interested in early suicide risk identification, barriers to help-seeking, crisis response, and social support systems.",
+      "url": "people.html#profile-wenye-zou",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "MPH student, Vanke School of Public Health, Tsinghua University",
+      "expertise": "Child and adolescent mental health, suicide and self-harm prevention, psychological autopsy, qualitative research, and public mental health. Zoe is particularly interested in early suicide risk identification, barriers to help-seeking, crisis response, and social support systems."
+    },
+    {
+      "id": "person-lehan-yang",
+      "type": "person",
+      "title": "Lehan Yang (杨乐涵)",
+      "summary": "Adolescent mental health, peer influence and social networks, school-based mental health interventions, and intensive longitudinal methods such as ecological momentary assessment.",
+      "url": "people.html#profile-lehan-yang",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Research Assistant, Tsinghua University",
+      "expertise": "Adolescent mental health, peer influence and social networks, school-based mental health interventions, and intensive longitudinal methods such as ecological momentary assessment."
+    },
+    {
+      "id": "person-cheng-yi",
+      "type": "person",
+      "title": "Cheng Yi",
+      "summary": "Depression subtyping.",
+      "url": "people.html#profile-cheng-yi",
+      "sourceIds": [
+        "people"
+      ],
+      "role": "Intern",
+      "expertise": "Depression subtyping."
     }
   ],
   "edges": [
