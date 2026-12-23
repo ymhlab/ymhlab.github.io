@@ -1,3 +1,3 @@
-# Lab site images
+# Website images
 
-These portraits, news photos, project images, and publication thumbnails were migrated from the public Youth Mental Health Lab website. The HTML identifies the relevant person, event, project, or paper. Original image rights remain with their respective holders.
+This directory contains lab member portraits, event photographs, research figures, and publication thumbnails. Image rights remain with their respective holders.
