@@ -29,7 +29,12 @@ jobs:
         env:
           SCHOLAR_AUTHOR_ID: ${{ vars.SCHOLAR_AUTHOR_ID || 'uVNpdf0AAAAJ' }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
-        run: python3 scripts/fetch_scholar.py
+        run: |
+          if [ -z "$SERPAPI_KEY" ]; then
+            echo "Scholar refresh skipped because no API key is configured. Using the saved bibliography."
+            exit 0
+          fi
+          python3 scripts/fetch_scholar.py
       - name: Commit the updated bibliography
         run: |
           git add -- data/publications.json
@@ -56,7 +61,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6.0.0
       - name: Stage public website files
         run: |
           mkdir -p _site/data
@@ -64,9 +69,9 @@ jobs:
           cp -R assets _site/
           find _site/assets -type f -name '*.md' -delete
           cp -- data/atlas-layout.json data/lab-atlas.json data/overrides.json data/publications.json _site/data/
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _site
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1
