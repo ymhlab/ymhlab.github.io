@@ -11,6 +11,7 @@ on:
         default: true
   push:
     branches: [main]
+    paths-ignore: ['**/*.md']
 
 concurrency:
   group: ymhlab-pages
@@ -44,18 +45,14 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update publication snapshot'
           git push origin HEAD:main
 
-  deploy:
+  build:
     needs: refresh
     if: always() && github.ref == 'refs/heads/main' && (needs.refresh.result == 'success' || needs.refresh.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      pages: read
     steps:
       - uses: actions/checkout@v6
         with:
@@ -72,6 +69,18 @@ jobs:
       - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5.0.1
